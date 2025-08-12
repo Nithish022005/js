@@ -1,0 +1,43 @@
+#tab{
+    margin-top: 30px;
+}
+body{
+     background-image: url("stem.avif");
+    background-color:gray;
+}
+#res{
+    height: 100px;
+    width: 600px;
+    font-size: x-large;
+}
+#tr,td{
+    height: 100px;
+    width: 100px;
+    font-size: 50px;
+}
+button{
+    height: 100px;
+    width: 150px;
+    font-size: x-large;
+    font: weight 2px;
+    background-color: transparent;
+}
+button[onclick^="calculate"]{
+    background:grey;
+    
+}
+button[onclick^="append"]{
+   background: grey;
+   
+}
+button[onclick^="operate"]{
+   background: grey;
+   
+}
+button[onclick^="clearresult"]{
+    background: red;
+    
+}
+button:hover{
+    color: aquamarine;
+}
