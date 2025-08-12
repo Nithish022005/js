@@ -33,9 +33,9 @@ function calculate(){
 document.getElementById('res').value=result;
 }
 function clearresult(){
-    let firstNumber="";
-    let SecondNumber="";
-    let operator="";
+     firstNumber="";
+     SecondNumber="";
+     operator="";
     document.getElementById('res').value="";
 }
 const clickSound = document.getElementById("clickSound");
@@ -53,4 +53,5 @@ document.querySelectorAll("button").forEach(button => {
         button.classList.add('button-pressed');
         setTimeout(() => button.classList.remove('button-pressed'), 200);
     });
+
 });
